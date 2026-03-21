@@ -1,2 +1,3 @@
-# micro-smart-home-o1s2
-Automated issue comment bot repository
+# Micro Smart Home O1S2
+
+Automated issue comment bot repository.
